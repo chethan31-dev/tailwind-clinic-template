@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <nav class="flex justify-between bg-blue-300 text-white">
+        <img src="https://www.dental-hub.in/wp-content/uploads/2023/03/importance_of_teeth_in_daily_life_dental.jpg" class="h-10 rounded-s-3xl px-3 pt-2" alt="" srcset="" />
+        <ul class="flex justify-end space-x-4 px-20 py-4">
+          <li class="cursor-pointer">home</li>
+          <li class="cursor-pointer">service</li>
+          <li class="cursor-pointer">contact us</li>
+          <li class="cursor-pointer">about us</li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <div class="h-96 bg-blue-200 py-40">
+        <div class="px-11 text-6xl">best clinic in town</div>
+        <div>
+          <p class="py-3  w-1/2">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae officia, sapiente deleniti optio veritatis nesciunt dolorem, quis porro in sit fuga eum numquam! </p>
+        <div class="button  ">
+          <button class="to-blue-300  bg-blue-300 px-4 py-2 rounded-2xl text-white">
+          book appointment</button>
+          <button class="to-blue-300">
+            contact us
+          </button>
+        </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

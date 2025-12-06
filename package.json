@@ -1,0 +1,11 @@
+{
+  "name": "dental-tailwind",
+  "version": "1.0.0",
+  "description": "BrightSmile Dental Clinic - static site (Tailwind CDN)",
+  "scripts": {
+    "preview": "npx http-server -c-1 . -p 3000",
+    "python-preview": "python -m http.server 3000"
+  },
+  "author": "",
+  "license": "ISC"
+}
